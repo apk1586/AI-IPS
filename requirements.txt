@@ -1,0 +1,25 @@
+
+# Network packet analysis
+scapy>=2.6,<3
+
+# Machine learning and data processing
+scikit-learn>=1.5
+numpy>=1.26
+pandas>=2.2
+joblib>=1.4
+
+# Backend API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.8
+
+# Security and caching
+redis>=5.0
+python-dotenv>=1.0
+
+# Dashboard
+streamlit>=1.39
+
+# Testing and code quality
+pytest>=8.0
+ruff>=0.8
