@@ -1,0 +1,4 @@
+dataset/**/*.csv filter=lfs diff=lfs merge=lfs -text
+dataset/**/*.pcap filter=lfs diff=lfs merge=lfs -text
+*.joblib filter=lfs diff=lfs merge=lfs -text
+*.pkl filter=lfs diff=lfs merge=lfs -text

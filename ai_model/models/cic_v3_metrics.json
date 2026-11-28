@@ -1,0 +1,259 @@
+{
+    "dataset": "CIC-IDS2017 V3",
+    "algorithm": "RandomForestClassifier",
+    "classes": [
+        "BENIGN",
+        "DoS",
+        "PortScan",
+        "Brute Force",
+        "Bot",
+        "Web Attack",
+        "Infiltration",
+        "Heartbleed"
+    ],
+    "features": [
+        "Destination Port",
+        "Flow Duration",
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Total",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Bwd URG Flags",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Min Packet Length",
+        "Max Packet Length",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "CWE Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Average Packet Size",
+        "Avg Fwd Segment Size",
+        "Avg Bwd Segment Size",
+        "Fwd Avg Bytes/Bulk",
+        "Fwd Avg Packets/Bulk",
+        "Fwd Avg Bulk Rate",
+        "Bwd Avg Bytes/Bulk",
+        "Bwd Avg Packets/Bulk",
+        "Bwd Avg Bulk Rate",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "Init_Win_bytes_forward",
+        "Init_Win_bytes_backward",
+        "act_data_pkt_fwd",
+        "min_seg_size_forward",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Max",
+        "Idle Min"
+    ],
+    "feature_count": 77,
+    "training_records": 157762,
+    "validation_records": 39441,
+    "training_seconds": 79.83059219999996,
+    "random_state": 42,
+    "parameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "class_weight": "balanced_subsample",
+        "imputation": "median"
+    },
+    "validation_metrics": {
+        "accuracy": 0.9940417332217742,
+        "balanced_accuracy": 0.9023916164696671,
+        "macro_f1": 0.8817886956796932,
+        "weighted_f1": 0.9942859713878343,
+        "classification_report": {
+            "BENIGN": {
+                "precision": 0.9989485805837881,
+                "recall": 0.9976,
+                "f1-score": 0.998273834838516,
+                "support": 20000.0
+            },
+            "DoS": {
+                "precision": 0.9973606740432444,
+                "recall": 0.9989832231825114,
+                "f1-score": 0.998171289241085,
+                "support": 9835.0
+            },
+            "PortScan": {
+                "precision": 0.9980013324450366,
+                "recall": 0.9986666666666667,
+                "f1-score": 0.9983338887037654,
+                "support": 6000.0
+            },
+            "Brute Force": {
+                "precision": 0.9821251241310824,
+                "recall": 0.9667644183773216,
+                "f1-score": 0.9743842364532019,
+                "support": 3069.0
+            },
+            "Bot": {
+                "precision": 0.9463414634146341,
+                "recall": 0.9872773536895675,
+                "f1-score": 0.9663760896637609,
+                "support": 393.0
+            },
+            "Web Attack": {
+                "precision": 0.43103448275862066,
+                "recall": 0.5555555555555556,
+                "f1-score": 0.4854368932038835,
+                "support": 135.0
+            },
+            "Infiltration": {
+                "precision": 1.0,
+                "recall": 0.7142857142857143,
+                "f1-score": 0.8333333333333334,
+                "support": 7.0
+            },
+            "Heartbleed": {
+                "precision": 0.6666666666666666,
+                "recall": 1.0,
+                "f1-score": 0.8,
+                "support": 2.0
+            },
+            "accuracy": 0.9940417332217742,
+            "macro avg": {
+                "precision": 0.877559790505384,
+                "recall": 0.9023916164696671,
+                "f1-score": 0.8817886956796932,
+                "support": 39441.0
+            },
+            "weighted avg": {
+                "precision": 0.9946147162888184,
+                "recall": 0.9940417332217742,
+                "f1-score": 0.9942859713878343,
+                "support": 39441.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                19952,
+                14,
+                11,
+                0,
+                22,
+                0,
+                0,
+                1
+            ],
+            [
+                9,
+                9825,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                1,
+                6,
+                5992,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            [
+                3,
+                1,
+                0,
+                2967,
+                0,
+                98,
+                0,
+                0
+            ],
+            [
+                5,
+                0,
+                0,
+                0,
+                388,
+                0,
+                0,
+                0
+            ],
+            [
+                1,
+                5,
+                0,
+                54,
+                0,
+                75,
+                0,
+                0
+            ],
+            [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                5,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2
+            ]
+        ]
+    },
+    "sklearn_version": "1.9.1",
+    "holdout_used_during_training": false,
+    "evaluation_note": "Row-level stratified validation. Not independent-day validation. DDoS holdout remains untouched."
+}
